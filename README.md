@@ -8,6 +8,16 @@ The application allows users to browse, search, filter, create, edit and delete 
 
 The main goal of this project is to apply advanced React concepts and create a functional, responsive and user-friendly application.
 
+## Live Demo
+
+Frontend: https://project-eventmanager-final.vercel.app/
+
+Backend: Hosted on Render using JSON Server.
+
+The application supports both local development and online deployment. Environment variables are used to configure the API URL for each environment.
+
+Note: This is a demonstration project. Data changes are not guaranteed to persist because the backend uses temporary storage.
+
 ## Features
 
 - Display a list of events with images, descriptions, dates and categories.
